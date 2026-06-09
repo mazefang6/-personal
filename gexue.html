@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>葛雪 - 金融科技应用专业 | 个人简历</title>
+    <meta name="description" content="葛雪，江苏财经职业技术学院金融科技应用专业，中共预备党员，求职简历">
+    <style>
+        :root {
+            --primary-color: #1a365d; /* 金融深蓝 */
+            --accent-color: #2b6cb0;
+            --bg-color: #f7fafc;
+            --card-bg: #ffffff;
+            --text-main: #2d3748;
+            --text-light: #718096;
+            --border-radius: 12px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.8;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* 头部卡片 */
+        .header-card {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px rgba(26, 54, 93, 0.15);
+        }
+
+        .avatar-placeholder {
+            width: 100px;
+            height: 100px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: bold;
+            border: 3px solid rgba(255,255,255,0.4);
+        }
+
+        .name { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+        .title { font-size: 16px; opacity: 0.9; margin-bottom: 15px; }
+        
+        .tags { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+        .tag {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            backdrop-filter: blur(4px);
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .contact-info a { color: white; text-decoration: none; border-bottom: 1px dashed rgba(255,255,255,0.5); }
+        .contact-info a:hover { border-bottom-style: solid; }
+
+        /* 内容卡片通用样式 */
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            padding-left: 12px;
+            border-left: 4px solid var(--accent-color);
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::before { content: ''; }
+
+        p { margin-bottom: 12px; color: var(--text-main); font-size: 15px; text-align: justify; }
+        p:last-child { margin-bottom: 0; }
+
+        /* 技能标签 */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-item {
+            background: #ebf4ff;
+            color: var(--accent-color);
+            padding: 6px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* 基本信息表格 */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+        .info-label {
+            color: var(--text-light);
+            min-width: 70px;
+            flex-shrink: 0;
+        }
+        .info-value { font-weight: 500; }
+
+        /* 底部 */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* 响应式 */
+        @media (max-width: 600px) {
+            body { padding: 12px; }
+            .header-card { padding: 30px 20px; }
+            .name { font-size: 24px; }
+            .card { padding: 20px; }
+            .contact-info { flex-direction: column; gap: 8px; }
+        }
+
+        /* 打印优化 */
+        @media print {
+            body { background: white; padding: 0; }
+            .header-card { background: var(--primary-color) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .card { box-shadow: none; border: 1px solid #eee; break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部信息 -->
+        <div class="header-card">
+            <div class="avatar-placeholder">葛</div>
+            <div class="name">葛雪</div>
+            <div class="title">金融科技应用专业 · 中共预备党员</div>
+            <div class="tags">
+                <span class="tag">🎓 2025届应届生</span>
+                <span class="tag">⭐ 班长 & 团支书</span>
+                <span class="tag">🏦 金融岗位适配</span>
+            </div>
+            <div class="contact-info">
+                <span>📱 138-0523-9042</span>
+                <a href="mailto:3214781498@qq.com">📧 3214781498@qq.com</a>
+                <span>📍 江苏·淮安</span>
+            </div>
+        </div>
+
+        <!-- 基本信息 -->
+        <div class="card">
+            <div class="section-title">基本信息</div>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">学号</span>
+                    <span class="info-value">2407140208</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">性别</span>
+                    <span class="info-value">女</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">院校</span>
+                    <span class="info-value">江苏财经职业技术学院</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">学院</span>
+                    <span class="info-value">金融学院</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">政治面貌</span>
+                    <span class="info-value">中共预备党员</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">职务</span>
+                    <span class="info-value">班长 / 团支书</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 专业技能 -->
+        <div class="card">
+            <div class="section-title">专业技能</div>
+            <div class="skills-grid">
+                <span class="skill-item">金融基础</span>
+                <span class="skill-item">金融科技应用</span>
+                <span class="skill-item">互联网金融</span>
+                <span class="skill-item">金融数据分析</span>
+                <span class="skill-item">财经素养</span>
+                <span class="skill-item">团队管理与统筹</span>
+                <span class="skill-item">沟通协调</span>
+                <span class="skill-item">公文写作</span>
+            </div>
+        </div>
+
+        <!-- 个人简介 -->
+        <div class="card">
+            <div class="section-title">关于我</div>
+            <p>本人为江苏财经职业技术学院金融学院金融科技应用专业在读学生，中共预备党员，现任班级班长、团支书。在校期间学习态度端正，专业基础扎实，学习成绩优异，系统掌握金融基础、金融科技、互联网金融、金融数据分析等专业知识，具备扎实的财经素养与金融岗位适配能力。</p>
+            <p>任职学生干部期间，责任心强、做事踏实细致，长期统筹班级日常管理、团务建设、学风建设及各类集体活动组织工作，具备良好的沟通协调、团队管理与统筹执行能力。能够高效平衡学业与工作，抗压能力、执行力与集体服务意识突出。</p>
+            <p>作为预备党员，严格自律、作风端正，思想积极上进，恪守职业准则与底线。性格踏实稳重、谦虚好学，善于快速学习新业务、适应新环境。</p>
+        </div>
+
+        <!-- 求职意向 -->
+        <div class="card">
+            <div class="section-title">求职态度</div>
+            <p>本人求职态度诚恳，踏实肯干，具备较强的责任心和团队协作精神。愿意从基础岗位积累经验，快速融入团队、立足岗位、踏实成长。期待能有机会加入贵单位，用所学所长为团队创造价值。</p>
+        </div>
+
+        <div class="footer">
+            © 2025 葛雪 | 本页面由 GitHub Pages 托管
+        </div>
+    </div>
+</body>
+</html>
